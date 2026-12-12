@@ -67,21 +67,17 @@
   "portfolio": {
     "title": "Un aperçu de notre <highlight>Portfolio</highlight>",
     "items": {
+      "gigueiros": {
+        "title": "Gigueiros",
+        "description": "Application pour musiciens et groupes qui centralise l'agenda des concerts, le répertoire et les cachets, avec un tableau de bord financier et la gestion des freelances."
+      },
       "escolaNeuma": {
         "title": "Escola Infantil Tia Neuma",
         "description": "Site institutionnel joyeux et accueillant aux tons pastel, structuré avec un carrousel automatique de bannières et un focus stratégique sur la captation de nouvelles inscriptions."
       },
-      "qualOTom": {
-        "title": "Qual o Tom App",
-        "description": "Plateforme interactive et haute performance pour les musiciens avec des outils de Champ Harmonique, Dictionnaire d'Accords et Progressions."
-      },
       "tarcilaCosta": {
         "title": "Tarcila Costa | Psychologue",
         "description": "Landing page minimaliste et éditoriale axée sur la captation de patients privés, transmettant éthique, accueil et autorité clinique."
-      },
-      "believeCalistenia": {
-        "title": "Believe Calistenia",
-        "description": "Landing page robuste et dynamique visant la conversion d'élèves de Calisthenie à Fortaleza, mettant en avant la communauté et le programme d'entraînements."
       }
     }
   },

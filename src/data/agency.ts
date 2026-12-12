@@ -7,24 +7,19 @@ export const agencyData = {
   },
   portfolio: [
     {
+      key: "gigueiros",
+      image: "https://api.microlink.io/?url=https://gigueiros.com.br&screenshot=true&meta=false&embed=screenshot.url",
+      link: "https://gigueiros.com.br",
+    },
+    {
       key: "escolaNeuma",
       image: "https://api.microlink.io/?url=https://escolatianeuma.com.br&screenshot=true&meta=false&embed=screenshot.url",
       link: "https://escolatianeuma.com.br",
     },
     {
-      key: "qualOTom",
-      image: "https://api.microlink.io/?url=https://qualotom.com.br&screenshot=true&meta=false&embed=screenshot.url",
-      link: "https://qualotom.com.br",
-    },
-    {
       key: "tarcilaCosta",
-      image: "https://api.microlink.io/?url=https://tarcilacostapsi.vercel.app&screenshot=true&meta=false&embed=screenshot.url",
+      image: "/portfolio/tarcila-costa.jpg",
       link: "https://tarcilacostapsi.vercel.app",
-    },
-    {
-      key: "believeCalistenia",
-      image: "https://api.microlink.io/?url=https://believecalistenia.vercel.app&screenshot=true&meta=false&embed=screenshot.url",
-      link: "https://believecalistenia.vercel.app",
     },
   ],
 } as const;
